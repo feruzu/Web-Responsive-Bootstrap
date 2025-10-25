@@ -1,0 +1,52 @@
+.navbar a {
+  color: rgb(185, 185, 185);
+}
+
+.navbar a.active, .navbar .navbar-brand {
+    color: white!important;
+}
+
+.content {
+    margin: 2rem 2rem;
+}
+.title {
+    text-align: center;
+}
+
+#navbar {
+    background-color: rgb(97, 94, 94)!important;
+ }
+
+ul .dropdown-menu show {
+     background-color: rgb(97, 94, 94)!important;
+}
+ 
+.card.card-body {
+    border: none;
+}
+
+.row.g-4 p {
+  width: 100%;            
+  display: block;         
+  text-align: justify;  
+}
+
+.list-group {
+    text-decoration: underline
+}
+
+.navbar-toggler {
+  border: 2px solid rgba(255, 255, 255, 0.151)!important; 
+ 
+}
+
+.navbar-toggler-icon {
+  filter: invert(1); 
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active {
+  border: 2px solid rgba(255, 255, 255, 0.151) !important;
+  background-color: transparent !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.151) !important; 
+}
